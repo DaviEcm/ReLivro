@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReLivro</title>
+    <meta name="description" content="A maior comunidade literária online do Brasil. Livros, recomendações, clube de leitura e muito mais.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Re<span class="logo-highlight">Livro</span></span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-list" id="navList">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#livros" class="nav-link">Livros</a></li>
+                    <li><a href="#categorias" class="nav-link">Categorias</a></li>
+                    <li><a href="#comunidade" class="nav-link">Comunidade</a></li>
+                    <li><a href="#clube" class="nav-link">Clube de Leitura</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Buscar livros, autores..." aria-label="Buscar">
+                    <button aria-label="Pesquisar">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+                    </button>
+                </div>
+                <a href="#" class="btn btn-outline">Entrar</a>
+                <a href="#" class="btn btn-primary">Criar Conta</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Descubra sua próxima grande história</h1>
+            <p class="hero-subtitle">Milhares de livros, leitores apaixonados e recomendações que transformam vidas.</p>
+            <div class="hero-buttons">
+                <a href="#livros" class="btn btn-primary btn-lg">Explorar Livros</a>
+                <a href="#comunidade" class="btn btn-outline-light btn-lg">Entrar na Comunidade</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Role para explorar</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+        </div>
+    </section>
+
+    <!-- CATEGORIAS -->
+    <section class="section categorias" id="categorias">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Explore por Categoria</h2>
+                <p class="section-subtitle">Encontre exatamente o que você procura</p>
+            </div>
+            <div class="categorias-grid">
+                <article class="categoria-card">
+                    <div class="categoria-img">
+                        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=400&h=300&fit=crop" alt="Ficção Literária" loading="lazy">
+                        <div class="categoria-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        </div>
+                    </div>
+                    <h3>Ficção Literária</h3>
+                </article>
+                <article class="categoria-card">
+                    <div class="categoria-img">
+                        <img src="Romance.jpg" alt="Romance" loading="lazy">
+                        <div class="categoria-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 7.66l.77.78 7.65 7.65 7.65-7.65.77-.78a5.4 5.4 0 0 0 0-7.66z"/></svg>
+                        </div>
+                    </div>
+                    <h3>Romance</h3>
+                </article>
+                <article class="categoria-card">
+                    <div class="categoria-img">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=300&fit=crop" alt="Tecnologia" loading="lazy">
+                        <div class="categoria-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+                        </div>
+                    </div>
+                    <h3>Tecnologia</h3>
+                </article>
+                <article class="categoria-card">
+                    <div class="categoria-img">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="Autoajuda" loading="lazy">
+                        <div class="categoria-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                    </div>
+                    <h3>Autoajuda</h3>
+                </article>
+                <article class="categoria-card">
+                    <div class="categoria-img">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400&h=300&fit=crop" alt="Ciência" loading="lazy">
+                        <div class="categoria-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v8"/><path d="M14 2v8"/><path d="M8.5 10 12 2l3.5 8"/><path d="M17 22H7l5-10 5 10z"/></svg>
+                        </div>
+                    </div>
+                    <h3>Ciência</h3>
+                </article>
+                <article class="categoria-card">
+                    <div class="categoria-img">
+                        <img src="Biografia.jpg" alt="Biografia" loading="lazy">
+                        <div class="categoria-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        </div>
+                    </div>
+                    <h3>Biografia</h3>
+                </article>
+                <article class="categoria-card">
+                    <div class="categoria-img">
+                        <img src="https://images.unsplash.com/photo-1614583224978-f05ce51ef5fa?w=400&h=300&fit=crop" alt="Fantasia" loading="lazy">
+                        <div class="categoria-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5z"/></svg>
+                        </div>
+                    </div>
+                    <h3>Fantasia</h3>
+                </article>
+                <article class="categoria-card">
+                    <div class="categoria-img">
+                        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=400&h=300&fit=crop" alt="Mistério" loading="lazy">
+                        <div class="categoria-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v2"/><path d="M11 14h.01"/></svg>
+                        </div>
+                    </div>
+                    <h3>Mistério</h3>
+                </article>
+                <article class="categoria-card">
+                    <div class="categoria-img">
+                        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=400&h=300&fit=crop" alt="História" loading="lazy">
+                        <div class="categoria-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                    </div>
+                    <h3>História</h3>
+                </article>
+                <article class="categoria-card">
+                    <div class="categoria-img">
+                        <img src="https://images.unsplash.com/photo-1509266272358-7701da638078?w=400&h=300&fit=crop" alt="Poesia" loading="lazy">
+                        <div class="categoria-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="m6 9 12 6"/><path d="m6 15 12-6"/></svg>
+                        </div>
+                    </div>
+                    <h3>Poesia</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVROS EM DESTAQUE -->
+    <section class="section livros" id="livros">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Livros em Destaque</h2>
+                <p class="section-subtitle">Os mais amados pela nossa comunidade</p>
+            </div>
+            <div class="livros-grid">
+                <article class="livro-card">
+                    <span class="livro-badge bestseller">Bestseller</span>
+                    <div class="livro-capa">
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=300&h=450&fit=crop" alt="Capa do livro O Alquimista" loading="lazy">
+                    </div>
+                    <div class="livro-info">
+                        <h3 class="livro-titulo">O Alquimista</h3>
+                        <p class="livro-autor">Paulo Coelho</p>
+                        <div class="livro-avaliacao">
+                            <span class="estrelas">★★★★★</span>
+                            <span class="nota">4.8</span>
+                        </div>
+                        <div class="livro-preco">
+                            <span class="preco-original">R$ 59,90</span>
+                            <span class="preco-atual">R$ 39,90</span>
+                            <span class="desconto">-33%</span>
+                        </div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="livro-card">
+                    <span class="livro-badge mais-vendido">Mais Vendido</span>
+                    <div class="livro-capa">
+                        <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=300&h=450&fit=crop" alt="Capa do livro Dom Casmurro" loading="lazy">
+                    </div>
+                    <div class="livro-info">
+                        <h3 class="livro-titulo">Dom Casmurro</h3>
+                        <p class="livro-autor">Machado de Assis</p>
+                        <div class="livro-avaliacao">
+                            <span class="estrelas">★★★★★</span>
+                            <span class="nota">4.9</span>
+                        </div>
+                        <div class="livro-preco">
+                            <span class="preco-original">R$ 49,90</span>
+                            <span class="preco-atual">R$ 29,90</span>
+                            <span class="desconto">-40%</span>
+                        </div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="livro-card">
+                    <span class="livro-badge recomendado">Recomendado</span>
+                    <div class="livro-capa">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=450&fit=crop" alt="Capa do livro 1984" loading="lazy">
+                    </div>
+                    <div class="livro-info">
+                        <h3 class="livro-titulo">1984</h3>
+                        <p class="livro-autor">George Orwell</p>
+                        <div class="livro-avaliacao">
+                            <span class="estrelas">★★★★★</span>
+                            <span class="nota">4.7</span>
+                        </div>
+                        <div class="livro-preco">
+                            <span class="preco-original">R$ 54,90</span>
+                            <span class="preco-atual">R$ 34,90</span>
+                            <span class="desconto">-36%</span>
+                        </div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="livro-card">
+                    <div class="livro-capa">
+                        <img src="https://images.unsplash.com/photo-1495640388908-05fa85288e61?w=300&h=450&fit=crop" alt="Capa do livro O Pequeno Príncipe" loading="lazy">
+                    </div>
+                    <div class="livro-info">
+                        <h3 class="livro-titulo">O Pequeno Príncipe</h3>
+                        <p class="livro-autor">Antoine de Saint-Exupéry</p>
+                        <div class="livro-avaliacao">
+                            <span class="estrelas">★★★★★</span>
+                            <span class="nota">4.9</span>
+                        </div>
+                        <div class="livro-preco">
+                            <span class="preco-original">R$ 44,90</span>
+                            <span class="preco-atual">R$ 24,90</span>
+                            <span class="desconto">-44%</span>
+                        </div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="livro-card">
+                    <span class="livro-badge recomendado">Recomendado</span>
+                    <div class="livro-capa">
+                        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=300&h=450&fit=crop" alt="Capa do livro A Metamorfose" loading="lazy">
+                    </div>
+                    <div class="livro-info">
+                        <h3 class="livro-titulo">A Metamorfose</h3>
+                        <p class="livro-autor">Franz Kafka</p>
+                        <div class="livro-avaliacao">
+                            <span class="estrelas">★★★★☆</span>
+                            <span class="nota">4.5</span>
+                        </div>
+                        <div class="livro-preco">
+                            <span class="preco-original">R$ 39,90</span>
+                            <span class="preco-atual">R$ 19,90</span>
+                            <span class="desconto">-50%</span>
+                        </div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="livro-card">
+                    <span class="livro-badge mais-vendido">Mais Vendido</span>
+                    <div class="livro-capa">
+                        <img src="Cortiço.jpg" alt="Capa do livro O Cortiço" loading="lazy">
+                    </div>
+                    <div class="livro-info">
+                        <h3 class="livro-titulo">O Cortiço</h3>
+                        <p class="livro-autor">Aluísio Azevedo</p>
+                        <div class="livro-avaliacao">
+                            <span class="estrelas">★★★★☆</span>
+                            <span class="nota">4.4</span>
+                        </div>
+                        <div class="livro-preco">
+                            <span class="preco-original">R$ 49,90</span>
+                            <span class="preco-atual">R$ 27,90</span>
+                            <span class="desconto">-44%</span>
+                        </div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="livro-card">
+                    <span class="livro-badge bestseller">Bestseller</span>
+                    <div class="livro-capa">
+                        <img src="https://images.unsplash.com/photo-1541963463532-d68292c34b19?w=300&h=450&fit=crop" alt="Capa do livro O Grande Gatsby" loading="lazy">
+                    </div>
+                    <div class="livro-info">
+                        <h3 class="livro-titulo">O Grande Gatsby</h3>
+                        <p class="livro-autor">F. Scott Fitzgerald</p>
+                        <div class="livro-avaliacao">
+                            <span class="estrelas">★★★★☆</span>
+                            <span class="nota">4.3</span>
+                        </div>
+                        <div class="livro-preco">
+                            <span class="preco-original">R$ 42,90</span>
+                            <span class="preco-atual">R$ 22,90</span>
+                            <span class="desconto">-47%</span>
+                        </div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="livro-card">
+                    <div class="livro-capa">
+                        <img src="O sol.jpg" alt="Capa do livro O Sol é Para Todos" loading="lazy">
+                    </div>
+                    <div class="livro-info">
+                        <h3 class="livro-titulo">O Sol é Para Todos</h3>
+                        <p class="livro-autor">Harper Lee</p>
+                        <div class="livro-avaliacao">
+                            <span class="estrelas">★★★★★</span>
+                            <span class="nota">4.8</span>
+                        </div>
+                        <div class="livro-preco">
+                            <span class="preco-original">R$ 59,90</span>
+                            <span class="preco-atual">R$ 35,90</span>
+                            <span class="desconto">-40%</span>
+                        </div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACESSÓRIOS -->
+    <section class="section acessorios" id="acessorios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Acessórios para Leitores</h2>
+                <p class="section-subtitle">Tudo para sua experiência de leitura ser perfeita</p>
+            </div>
+            <div class="acessorios-grid">
+                <article class="acessorio-card">
+                    <div class="acessorio-img">
+                        <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400&h=300&fit=crop" alt="Marcadores Premium" loading="lazy">
+                    </div>
+                    <div class="acessorio-info">
+                        <h3>Marcadores Premium</h3>
+                        <p>Conjunto com 10 marcadores artesanais de metal</p>
+                        <div class="acessorio-avaliacao">★★★★★ 4.9</div>
+                        <div class="acessorio-preco">R$ 49,90</div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="acessorio-card">
+                    <div class="acessorio-img">
+                        <img src="lumi.jpg" alt="Luminária de Leitura" loading="lazy">
+                    </div>
+                    <div class="acessorio-info">
+                        <h3>Luminária de Leitura</h3>
+                        <p>LED flexível com ajuste de intensidade</p>
+                        <div class="acessorio-avaliacao">★★★★★ 4.8</div>
+                        <div class="acessorio-preco">R$ 89,90</div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="acessorio-card">
+                    <div class="acessorio-img">
+                        <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400&h=300&fit=crop" alt="Caneca Literária" loading="lazy">
+                    </div>
+                    <div class="acessorio-info">
+                        <h3>Caneca Literária</h3>
+                        <p>Caneca cerâmica com frases de autores famosos</p>
+                        <div class="acessorio-avaliacao">★★★★☆ 4.6</div>
+                        <div class="acessorio-preco">R$ 39,90</div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="acessorio-card">
+                    <div class="acessorio-img">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" alt="Fone para Audiobooks" loading="lazy">
+                    </div>
+                    <div class="acessorio-info">
+                        <h3>Fone para Audiobooks</h3>
+                        <p>Conforto prolongado, som cristalino</p>
+                        <div class="acessorio-avaliacao">★★★★★ 4.7</div>
+                        <div class="acessorio-preco">R$ 199,90</div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="acessorio-card">
+                    <div class="acessorio-img">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop" alt="Bolsa para Livros" loading="lazy">
+                    </div>
+                    <div class="acessorio-info">
+                        <h3>Bolsa para Livros</h3>
+                        <p>Eco-friendly, cabe até 5 livros</p>
+                        <div class="acessorio-avaliacao">★★★★☆ 4.5</div>
+                        <div class="acessorio-preco">R$ 79,90</div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="acessorio-card">
+                    <div class="acessorio-img">
+                        <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=400&h=300&fit=crop" alt="Capa Protetora" loading="lazy">
+                    </div>
+                    <div class="acessorio-info">
+                        <h3>Capa Protetora</h3>
+                        <p>Kit com 5 capas ajustáveis transparentes</p>
+                        <div class="acessorio-avaliacao">★★★★☆ 4.4</div>
+                        <div class="acessorio-preco">R$ 29,90</div>
+                        <button class="btn btn-primary btn-comprar">Comprar</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMUNIDADE -->
+    <section class="section comunidade" id="comunidade">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Comunidade ReLivro</h2>
+                <p class="section-subtitle">Conecte-se com leitores apaixonados</p>
+            </div>
+            <div class="comunidade-grid">
+                <article class="comunidade-card">
+                    <div class="comunidade-header">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="Ana Carolina" class="comunidade-avatar" loading="lazy">
+                        <div class="comunidade-user">
+                            <h4>Ana Carolina</h4>
+                            <p>Lendo: <strong>O Alquimista</strong></p>
+                        </div>
+                    </div>
+                    <p class="comunidade-texto">"Quando você realmente deseja algo, todo o universo conspira para que você realize o seu desejo. Livro transformador!"</p>
+                    <div class="comunidade-acoes">
+                        <button class="acao-btn" aria-label="Curtir">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 7.66l.77.78 7.65 7.65 7.65-7.65.77-.78a5.4 5.4 0 0 0 0-7.66z"/></svg>
+                            <span>128</span>
+                        </button>
+                        <button class="acao-btn" aria-label="Comentar">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            <span>24</span>
+                        </button>
+                        <button class="acao-btn" aria-label="Compartilhar">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                            <span>12</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="comunidade-card">
+                    <div class="comunidade-header">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Pedro Henrique" class="comunidade-avatar" loading="lazy">
+                        <div class="comunidade-user">
+                            <h4>Pedro Henrique</h4>
+                            <p>Lendo: <strong>1984</strong></p>
+                        </div>
+                    </div>
+                    <p class="comunidade-texto">"Orwell foi além do seu tempo. Cada página me faz refletir sobre o mundo atual. Leitura obrigatória para todos."</p>
+                    <div class="comunidade-acoes">
+                        <button class="acao-btn" aria-label="Curtir">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 7.66l.77.78 7.65 7.65 7.65-7.65.77-.78a5.4 5.4 0 0 0 0-7.66z"/></svg>
+                            <span>256</span>
+                        </button>
+                        <button class="acao-btn" aria-label="Comentar">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            <span>42</span>
+                        </button>
+                        <button class="acao-btn" aria-label="Compartilhar">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                            <span>18</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="comunidade-card">
+                    <div class="comunidade-header">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Mariana Silva" class="comunidade-avatar" loading="lazy">
+                        <div class="comunidade-user">
+                            <h4>Mariana Silva</h4>
+                            <p>Lendo: <strong>Harry Potter</strong></p>
+                        </div>
+                    </div>
+                    <p class="comunidade-texto">"Relendo pela terceira vez e ainda me surpreendo com novos detalhes. A magia nunca envelhece!"</p>
+                    <div class="comunidade-acoes">
+                        <button class="acao-btn" aria-label="Curtir">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 7.66l.77.78 7.65 7.65 7.65-7.65.77-.78a5.4 5.4 0 0 0 0-7.66z"/></svg>
+                            <span>189</span>
+                        </button>
+                        <button class="acao-btn" aria-label="Comentar">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            <span>33</span>
+                        </button>
+                        <button class="acao-btn" aria-label="Compartilhar">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                            <span>9</span>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAPA LITERÁRIO -->
+    <section class="section mapa-literario" id="mapa">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mapa Literário Mundial</h2>
+                <p class="section-subtitle">Descubra histórias de cada canto do planeta</p>
+            </div>
+            <div class="mapa-grid">
+                <article class="pais-card">
+                    <div class="pais-header">
+                        <span class="pais-bandeira">🇧🇷</span>
+                        <h3>Brasil</h3>
+                    </div>
+                    <p class="pais-descricao">Literatura rica em identidade cultural, desde os romances de Machado de Assis até os poetas modernistas.</p>
+                    <div class="pais-livros">
+                        <span class="livro-tag">Dom Casmurro</span>
+                        <span class="livro-tag">O Cortiço</span>
+                    </div>
+                </article>
+
+                <article class="pais-card">
+                    <div class="pais-header">
+                        <span class="pais-bandeira">🇺🇸</span>
+                        <h3>Estados Unidos</h3>
+                    </div>
+                    <p class="pais-descricao">Grandes clássicos da literatura americana que marcaram gerações e influenciaram o mundo inteiro.</p>
+                    <div class="pais-livros">
+                        <span class="livro-tag">O Grande Gatsby</span>
+                        <span class="livro-tag">O Sol é Para Todos</span>
+                    </div>
+                </article>
+
+                <article class="pais-card">
+                    <div class="pais-header">
+                        <span class="pais-bandeira">🇬🇧</span>
+                        <h3>Reino Unido</h3>
+                    </div>
+                    <p class="pais-descricao">Da terra de Shakespeare ao universo mágico de Harry Potter, uma história literária imensa.</p>
+                    <div class="pais-livros">
+                        <span class="livro-tag">Harry Potter</span>
+                        <span class="livro-tag">O Hobbit</span>
+                    </div>
+                </article>
+
+                <article class="pais-card">
+                    <div class="pais-header">
+                        <span class="pais-bandeira">🇯🇵</span>
+                        <h3>Japão</h3>
+                    </div>
+                    <p class="pais-descricao">Prosa delicada e poética que captura a essência da cultura japonesa contemporânea.</p>
+                    <div class="pais-livros">
+                        <span class="livro-tag">Norwegian Wood</span>
+                        <span class="livro-tag">Kafka à Beira-Mar</span>
+                    </div>
+                </article>
+
+                <article class="pais-card">
+                    <div class="pais-header">
+                        <span class="pais-bandeira">🇫🇷</span>
+                        <h3>França</h3>
+                    </div>
+                    <p class="pais-descricao">Berço de grandes pensadores e romancistas que definiram a literatura mundial.</p>
+                    <div class="pais-livros">
+                        <span class="livro-tag">O Pequeno Príncipe</span>
+                        <span class="livro-tag">Os Miseráveis</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLUBE DE LEITURA -->
+    <section class="section clube" id="clube">
+        <div class="container">
+            <div class="clube-content">
+                <div class="clube-texto">
+                    <span class="clube-label">Premium</span>
+                    <h2 class="section-title">Clube de Leitura ReLivro</h2>
+                    <p class="clube-descricao">Participe de leituras coletivas, alcance metas mensais, suba no ranking de participação e participe de eventos online exclusivos com autores.</p>
+                    <ul class="clube-beneficios">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Leituras coletivas mensais
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Metas e desafios gamificados
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Ranking de participação
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Eventos online com autores
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-lg">Participar Agora</a>
+                </div>
+                <div class="clube-visual">
+                    <div class="clube-cards">
+                        <div class="clube-card-item">
+                            <span class="clube-card-mes">Junho</span>
+                            <span class="clube-card-livro">O Alquimista</span>
+                            <span class="clube-card-participantes">1.234 participantes</span>
+                        </div>
+                        <div class="clube-card-item">
+                            <span class="clube-card-mes">Julho</span>
+                            <span class="clube-card-livro">1984</span>
+                            <span class="clube-card-participantes">987 participantes</span>
+                        </div>
+                        <div class="clube-card-item">
+                            <span class="clube-card-mes">Agosto</span>
+                            <span class="clube-card-livro">Dom Casmurro</span>
+                            <span class="clube-card-participantes">1.567 participantes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESTATÍSTICAS -->
+    <section class="section estatisticas" id="estatisticas">
+        <div class="container">
+            <div class="estatisticas-grid">
+                <div class="estatistica-item">
+                    <span class="estatistica-numero" data-target="50000">0</span>
+                    <span class="estatistica-sufixo">+</span>
+                    <p class="estatistica-label">Livros</p>
+                </div>
+                <div class="estatistica-item">
+                    <span class="estatistica-numero" data-target="100000">0</span>
+                    <span class="estatistica-sufixo">+</span>
+                    <p class="estatistica-label">Usuários</p>
+                </div>
+                <div class="estatistica-item">
+                    <span class="estatistica-numero" data-target="1000">0</span>
+                    <span class="estatistica-sufixo">+</span>
+                    <p class="estatistica-label">Clubes</p>
+                </div>
+                <div class="estatistica-item">
+                    <span class="estatistica-numero" data-target="500000">0</span>
+                    <span class="estatistica-sufixo">+</span>
+                    <p class="estatistica-label">Avaliações</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="section blog" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Blog ReLivro</h2>
+                <p class="section-subtitle">Notícias, dicas e curiosidades do mundo literário</p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&h=350&fit=crop" alt="Dicas de Leitura" loading="lazy">
+                        <span class="blog-categoria">Dicas</span>
+                    </div>
+                    <div class="blog-info">
+                        <h3>10 Dicas para Ler Mais em 2026</h3>
+                        <p>Descubra como criar o hábito da leitura e devorar mais livros este ano com estratégias simples e eficazes.</p>
+                        <a href="#" class="blog-link">Ler Artigo →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=600&h=350&fit=crop" alt="Literatura Brasileira" loading="lazy">
+                        <span class="blog-categoria">Literatura</span>
+                    </div>
+                    <div class="blog-info">
+                        <h3>Os Clássicos da Literatura Brasileira</h3>
+                        <p>Uma viagem pelas obras que definiram nossa identidade cultural e literária ao longo dos séculos.</p>
+                        <a href="#" class="blog-link">Ler Artigo →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=600&h=350&fit=crop" alt="Organização" loading="lazy">
+                        <span class="blog-categoria">Organização</span>
+                    </div>
+                    <div class="blog-info">
+                        <h3>Como Organizar sua Estante de Livros</h3>
+                        <p>Dicas criativas para deixar sua coleção de livros organizada e visualmente impressionante.</p>
+                        <a href="#" class="blog-link">Ler Artigo →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1470549638415-0a0755be0619?w=600&h=350&fit=crop" alt="Resenhas" loading="lazy">
+                        <span class="blog-categoria">Resenhas</span>
+                    </div>
+                    <div class="blog-info">
+                        <h3>Resenha: O Sol é Para Todos</h3>
+                        <p>Uma análise profunda do clássico de Harper Lee e por que ele continua relevante nos dias de hoje.</p>
+                        <a href="#" class="blog-link">Ler Artigo →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter" id="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Receba recomendações literárias exclusivas</h2>
+                <p>As melhores dicas de leitura direto no seu e-mail toda semana.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Digite seu e-mail" required aria-label="E-mail para newsletter">
+                    <button type="submit" class="btn btn-light btn-lg">Assinar</button>
+                </form>
+                <p class="newsletter-success" id="newsletterSuccess">Obrigado por assinar! Em breve você receberá nossas recomendações.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#">Sobre</a></li>
+                        <li><a href="#">História</a></li>
+                        <li><a href="#">Carreiras</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Comunidade</h4>
+                    <ul>
+                        <li><a href="#">Fórum</a></li>
+                        <li><a href="#">Clube</a></li>
+                        <li><a href="#">Eventos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ajuda</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contato</a></li>
+                        <li><a href="#">Suporte</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Redes</h4>
+                    <ul class="footer-social">
+                        <li><a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            Instagram
+                        </a></li>
+                        <li><a href="#" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                            Facebook
+                        </a></li>
+                        <li><a href="#" aria-label="X">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+                            X
+                        </a></li>
+                        <li><a href="#" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.13C5.12 19.56 12 19.56 12 19.56s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                            YouTube
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 ReLivro — Todos os direitos reservados, Desenvolvido por Davi Elias.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Tenta remover overlays/injeções que contenham 'Kimi' no DOM
+        (function(){
+            try {
+                function removeKimi() {
+                    // remove elementos cujo id ou class contenha 'kimi'
+                    document.querySelectorAll('[id*="kimi" i], [class*="kimi" i]').forEach(function(el){ el.remove(); });
+
+                    // remove elementos cujo texto contenha 'Kimi'
+                    var all = document.getElementsByTagName('*');
+                    for (var i = all.length - 1; i >= 0; i--) {
+                        var el = all[i];
+                        if (el && el.childElementCount === 0 && /kimi/i.test((el.textContent||'').trim())) {
+                            el.remove();
+                        }
+                    }
+                }
+
+                // rodar agora e observar mudanças periódicas (caso seja injetado depois)
+                removeKimi();
+                setInterval(removeKimi, 1500);
+            } catch (e) {
+                console.warn('Remoção Kimi falhou:', e);
+            }
+        })();
+    </script>
+</body>
+</html>
